@@ -1,0 +1,11 @@
+{
+  "schema": {
+    "request_id": "str",
+    "amount": "int",
+    "age": "int"
+  },
+  "rules": [
+    {"name": "min_age", "field": "age", "operator": ">", "value": 18},
+    {"name": "max_amount", "field": "amount", "operator": "<", "value": 50000}
+  ]
+}
